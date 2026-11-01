@@ -1,0 +1,13 @@
+# Weather data: large, re-downloadable, never commit
+data/
+*.grib2
+*.idx
+*.nc
+*.zarr/
+
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
