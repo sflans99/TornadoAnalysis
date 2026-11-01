@@ -1,0 +1,13 @@
+name: tornado
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - xarray
+  - zarr
+  - gcsfs
+  - matplotlib
+  - metpy
+  - jupyterlab
